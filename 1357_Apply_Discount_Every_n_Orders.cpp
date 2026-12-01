@@ -18,6 +18,7 @@ public:
         }
     }
 
+  
     double getBill(vector<int> product, vector<int> amount) {
         count++;
         double total = 0;
